@@ -188,7 +188,7 @@ flowchart TD
 
 #### 3.3.2 Current frame STEP model
 
-The values below were measured from the current [`frame design.step`](../headset/cad/frame%20design.step) export. They describe the unmodified model and do not prove fit after adding padding, the rear opening, or the dial.
+The values below were measured from the current [`EEG Headset.step`](../headset/cad/EEG%20Headset.step) export. They describe the unmodified model and do not prove fit after adding padding, the rear opening, or the dial.
 
 | Property | Value |
 |---|---:|
@@ -458,7 +458,7 @@ explain which parts apply by choice (good practice) versus by obligation.
 ## 8. References
 
 1. [EEG headset design documentation and previous-design comparison](../headset/README.md)
-2. [Current headset frame STEP model](../headset/cad/frame%20design.step)
+2. [Current headset STEP model](../headset/cad/EEG%20Headset.step)
 3. [Datwyler SoftPulse products — SoftPulse Brush Long](https://datwyler.com/company/innovation/softpulse/products/)
 4. [Selected rear adjustment dial](https://www.amazon.fr/dp/B0F7X6MM9G)
 5. [Selected ABUS chin strap Scator(-E)](https://www.galaxus.ch/en/s4/product/abus-chin-strap-scator-e-work-safety-accessories-52403525)
@@ -488,16 +488,17 @@ The highlighted map below was prepared by the project author and identifies the 
 
 | File | Description | Format | Units | Status |
 |---|---|---|---|---|
-| [`frame design.step`](../headset/cad/frame%20design.step) | Current headset-frame prototype exported from Fusion 360 | STEP AP214 | mm | Work in progress |
-| [`frame test.step`](../headset/cad/frame%20test.step) | Additional headset-frame prototype export | STEP AP214 | mm | Work in progress |
-| [`Power board box.step`](../headset/cad/Power%20board%20box.step) | Power-board enclosure body | STEP AP214 | mm | First prototype |
-| [`Power board lid.step`](../headset/cad/Power%20board%20lid.step) | Power-board enclosure lid | STEP AP214 | mm | First prototype |
-| [`Decoding box.step`](../headset/cad/Decoding%20box.step) | Decoding-board enclosure body | STEP AP214 | mm | First prototype |
-| [`decoding lid.step`](../headset/cad/decoding%20lid.step) | Decoding-board enclosure lid | STEP AP214 | mm | First prototype |
-| [`Battery box.step`](../headset/cad/Battery%20box.step) | Battery enclosure body | STEP AP214 | mm | Work in progress |
-| [`battery lid.step`](../headset/cad/battery%20lid.step) | Battery enclosure lid | STEP AP214 | mm | Work in progress |
-
-The complete headset assembly will be added when it is ready for repository review.
+| [`EEG Headset.step`](../headset/cad/EEG%20Headset.step) | Headset assembly | STEP AP214 | mm | Current export |
+| [`New assembly of headset+boards.step`](../headset/cad/New%20assembly%20of%20headset%2Bboards.step) | Headset and board assemblies | STEP AP214 | mm | Current export |
+| [`Power board assembly.step`](../headset/cad/Power%20board%20assembly.step) | Power-board assembly | STEP AP214 | mm | Current export |
+| [`Power board box.step`](../headset/cad/Power%20board%20box.step) | Power-board enclosure body | STEP AP214 | mm | Current export |
+| [`Power board lid.step`](../headset/cad/Power%20board%20lid.step) | Power-board enclosure lid | STEP AP214 | mm | Current export |
+| [`Decoding assembly.step`](../headset/cad/Decoding%20assembly.step) | Decoding-board assembly | STEP AP214 | mm | Current export |
+| [`Decoding box.step`](../headset/cad/Decoding%20box.step) | Decoding-board enclosure body | STEP AP214 | mm | Current export |
+| [`Decoding lid.step`](../headset/cad/Decoding%20lid.step) | Decoding-board enclosure lid | STEP AP214 | mm | Current export |
+| [`Battery assembly.step`](../headset/cad/Battery%20assembly.step) | Battery assembly | STEP AP214 | mm | Current export |
+| [`Battery box.step`](../headset/cad/Battery%20box.step) | Battery enclosure body | STEP AP214 | mm | Current export |
+| [`battery lid.step`](../headset/cad/battery%20lid.step) | Battery enclosure lid | STEP AP214 | mm | Current export |
 
 ### Appendix C: Preliminary component list
 
