@@ -1,2 +1,16 @@
-.DS_Store
+# KiCad automatic backups
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.bak
+
+# KiCad local preferences
+*.kicad_prl
+
+# KiCad temporary and lock files
+~*.lck
+*.tmp
+
+# macOS files
 .DS_Store
