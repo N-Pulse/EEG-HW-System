@@ -489,6 +489,7 @@ The highlighted map below was prepared by the project author and identifies the 
 | File | Description | Format | Units | Status |
 |---|---|---|---|---|
 | [`EEG Headset.step`](../headset/cad/EEG%20Headset.step) | Headset assembly | STEP AP214 | mm | Current export |
+| [`Springless assembly v2.step`](../headset/cad/Springless%20assembly%20v2.step) | Springless electrode-holder assembly | STEP AP214 | mm | Current export |
 | [`New assembly of headset+boards.step`](../headset/cad/New%20assembly%20of%20headset%2Bboards.step) | Headset and board assemblies | STEP AP214 | mm | Current export |
 | [`Power board assembly.step`](../headset/cad/Power%20board%20assembly.step) | Power-board assembly | STEP AP214 | mm | Current export |
 | [`Power board box.step`](../headset/cad/Power%20board%20box.step) | Power-board enclosure body | STEP AP214 | mm | Current export |
