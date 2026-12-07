@@ -56,16 +56,18 @@ The new design combines elements from the previous years. We decided to make a r
 
 | File | Description | Format | Units | Status |
 |---|---|---|---|---|
-| [`frame design.step`](cad/frame%20design.step) | Current headset-frame prototype exported from Fusion 360 | STEP AP214 | mm | Work in progress |
-| [`frame test.step`](cad/frame%20test.step) | Additional headset-frame prototype export | STEP AP214 | mm | Work in progress |
-| [`Power board box.step`](cad/Power%20board%20box.step) | Power-board enclosure body | STEP AP214 | mm | First prototype |
-| [`Power board lid.step`](cad/Power%20board%20lid.step) | Power-board enclosure lid | STEP AP214 | mm | First prototype |
-| [`Decoding box.step`](cad/Decoding%20box.step) | Decoding-board enclosure body | STEP AP214 | mm | First prototype |
-| [`decoding lid.step`](cad/decoding%20lid.step) | Decoding-board enclosure lid | STEP AP214 | mm | First prototype |
-| [`Battery box.step`](cad/Battery%20box.step) | Battery enclosure body | STEP AP214 | mm | Work in progress |
-| [`battery lid.step`](cad/battery%20lid.step) | Battery enclosure lid | STEP AP214 | mm | Work in progress |
-
-The complete headset assembly will be added when it is ready.
+| [`EEG Headset.step`](cad/EEG%20Headset.step) | Headset assembly | STEP AP214 | mm | Current export |
+| [`Springless assembly v2.step`](cad/Springless%20assembly%20v2.step) | Springless electrode-holder assembly | STEP AP214 | mm | Current export |
+| [`New assembly of headset+boards.step`](cad/New%20assembly%20of%20headset%2Bboards.step) | Headset and board assemblies | STEP AP214 | mm | Current export |
+| [`Power board assembly.step`](cad/Power%20board%20assembly.step) | Power-board assembly | STEP AP214 | mm | Current export |
+| [`Power board box.step`](cad/Power%20board%20box.step) | Power-board enclosure body | STEP AP214 | mm | Current export |
+| [`Power board lid.step`](cad/Power%20board%20lid.step) | Power-board enclosure lid | STEP AP214 | mm | Current export |
+| [`Decoding assembly.step`](cad/Decoding%20assembly.step) | Decoding-board assembly | STEP AP214 | mm | Current export |
+| [`Decoding box.step`](cad/Decoding%20box.step) | Decoding-board enclosure body | STEP AP214 | mm | Current export |
+| [`Decoding lid.step`](cad/Decoding%20lid.step) | Decoding-board enclosure lid | STEP AP214 | mm | Current export |
+| [`Battery assembly.step`](cad/Battery%20assembly.step) | Battery assembly | STEP AP214 | mm | Current export |
+| [`Battery box.step`](cad/Battery%20box.step) | Battery enclosure body | STEP AP214 | mm | Current export |
+| [`battery lid.step`](cad/battery%20lid.step) | Battery enclosure lid | STEP AP214 | mm | Current export |
 
 ## Planned purchased components
 
