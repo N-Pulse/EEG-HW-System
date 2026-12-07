@@ -1,2 +1,30 @@
-.DS_Store
+# --- KiCad ---
+
+# Automatic backups
+*-backups/
+
+# Local user preferences
+*.kicad_prl
+
+# Editor backups and autosaves
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-bak
+_autosave-*
+
+# Lock files
+*.lck
+
+# Temporary files and caches
+fp-info-cache
+*.tmp
+.history/
+
+# --- Generated outputs ---
+*.net
+gerbers/
+production/
+jlcpcb/
+
+# --- macOS ---
 .DS_Store
